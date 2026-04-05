@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Cafetea Cafe – A premium café experience offering handcrafted teas, coffees, snacks, and desserts in a cozy, elegant ambiance." />
+  <meta name="keywords" content="cafe, coffee, tea, desserts, snacks, cafetea, premium cafe" />
+  <title>Cafetea Cafe | Where Every Sip Tells a Story</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ============================
+       PRELOADER
+  ============================ -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-cup">☕</div>
+    <div class="preloader-logo">Cafetea <span>Cafe</span></div>
+    <div class="preloader-bar">
+      <div class="preloader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- ============================
+       NAVBAR
+  ============================ -->
+  <nav id="navbar" class="navbar navbar-expand-lg">
+    <div class="container">
+      <!-- Brand -->
+      <a class="navbar-brand" href="#hero">
+        <span class="brand-icon">☕</span>
+        Cafetea <span>Cafe</span>
+      </a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="nav-link nav-cta-btn" href="#contact">
+              <i class="bi bi-calendar-check me-1"></i> Book a Table
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================
+       HERO SECTION
+  ============================ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating decorative elements -->
+    <div class="hero-float-1">☕</div>
+    <div class="hero-float-2">🍵</div>
+    <div class="hero-float-3">🌿</div>
+
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-8">
+
+          <div class="hero-badge">
+            <i class="bi bi-star-fill"></i>
+            Premium Café Experience Since 2014
+          </div>
+
+          <h1 class="hero-title">
+            Welcome to<br>
+            <span>Cafetea</span> Cafe
+          </h1>
+
+          <p class="hero-tagline">
+            <span id="hero-typing">Where Every Sip Tells a Story</span><span class="text-gold">|</span>
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#menu" id="explore-menu-btn" class="btn-gold">
+              <i class="bi bi-cup-hot"></i> Explore Menu
+            </a>
+            <a href="#contact" id="book-table-btn" class="btn-outline-warm">
+              <i class="bi bi-calendar2-check"></i> Book a Table
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat-num">5000+</span>
+              <span class="hero-stat-label">Happy Customers</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">50+</span>
+              <span class="hero-stat-label">Menu Items</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">10</span>
+              <span class="hero-stat-label">Years of Taste</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ============================
+       ABOUT SECTION
+  ============================ -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <!-- Image Column -->
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="about-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80"
+              alt="Cafetea Cafe interior with artisan coffee" class="about-img-main" loading="lazy" />
+            <div class="about-img-badge">
+              <span class="num">10</span>
+              <span class="text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Column -->
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="about-content">
+            <span class="section-badge">Our Story</span>
+            <h2 class="section-title">More Than Just a Cup of<br><em>Coffee or Tea</em></h2>
+            <div class="gold-divider left"></div>
+            <p class="text-muted mb-3" style="font-size: 0.95rem; line-height: 1.9;">
+              Cafetea Cafe was born in 2014 from a simple dream — to create a space where great flavors meet warm
+              conversations. Nestled in the heart of the city, our café is a sanctuary where every brew is crafted with
+              precision, passion, and love.
+            </p>
+
+
+            <div class="about-features">
+              <div class="about-feature-item">
+                <span class="about-feature-icon">🌿</span>
+                <div>
+                  <h6>Ethically Sourced</h6>
+                  <p>Direct-trade ingredients from local farms</p>
+                </div>
+              </div>
+              <div class="about-feature-item">
+                <span class="about-feature-icon">👨‍🍳</span>
+                <div>
+                  <h6>Expert Brewmasters</h6>
+                  <p>Certified baristas with 5+ years of craft</p>
+                </div>
+              </div>
+
+            </div>
+
+            <a href="#menu" class="btn-gold mt-4 d-inline-flex">
+              <i class="bi bi-arrow-right-circle me-2"></i> Explore Our Menu
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       STATS SECTION
+  ============================ -->
+  <section id="stats">
+    <div class="container">
+      <div class="row g-0">
+
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="stat-card">
+            <span class="stat-icon">😊</span>
+            <span class="stat-number" data-target="5000" data-suffix="+">0+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-card">
+            <span class="stat-icon">☕</span>
+            <span class="stat-number" data-target="50" data-suffix="+">0+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-card">
+            <span class="stat-icon">🏅</span>
+            <span class="stat-number" data-target="10" data-suffix="">0</span>
+            <span class="stat-label">Years of Taste</span>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-card">
+            <span class="stat-icon">⭐</span>
+            <span class="stat-number" data-target="4" data-suffix=".9">0.0</span>
+            <span class="stat-label">Average Rating</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       WHY CHOOSE US
+  ============================ -->
+  <section id="why-us">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Why Us</span>
+        <h2 class="section-title">Why Customers Love <em>Cafetea</em></h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">We go beyond just great coffee — we create an experience you'll want to return to.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="why-card">
+            <div class="why-icon">🫖</div>
+            <h5>Artisan Brews</h5>
+            <p>Hand-selected teas and single-origin coffees brewed to perfection by our certified experts.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-card">
+            <div class="why-icon">🧁</div>
+            <h5>Fresh Daily Bakes</h5>
+            <p>Our pastries, cakes, and desserts are made fresh every morning using finest ingredients.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-card">
+            <div class="why-icon">🛋️</div>
+            <h5>Cozy Ambiance</h5>
+            <p>A warm, elegant space designed for relaxation, conversations, and creative inspiration.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="why-card">
+            <div class="why-icon">⚡</div>
+            <h5>Fast Service</h5>
+            <p>Quick preparation without compromising quality — your order ready in under 5 minutes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       MENU SECTION
+  ============================ -->
+  <section id="menu">
+    <div class="container">
+      <div class="text-center mb-4" data-aos="fade-up">
+        <span class="section-badge">Our Menu</span>
+        <h2 class="section-title">Crafted With Love — <em>Every Item</em></h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">From morning tea to evening desserts — there's something for every craving.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="menu-filter-tabs" data-aos="fade-up" data-aos-delay="100">
+        <button class="menu-tab-btn active" id="filter-all" data-filter="all">🍽️ All Items</button>
+        <button class="menu-tab-btn" id="filter-tea" data-filter="tea">🍵 Tea</button>
+        <button class="menu-tab-btn" id="filter-coffee" data-filter="coffee">☕ Coffee</button>
+        <button class="menu-tab-btn" id="filter-snacks" data-filter="snacks">🥐 Snacks</button>
+        <button class="menu-tab-btn" id="filter-desserts" data-filter="desserts">🍰 Desserts</button>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div class="row g-4" id="menu-grid">
+
+        <!-- TEA 1 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="tea" data-aos="fade-up" data-aos-delay="0">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500&q=80" alt="Masala Chai"
+                class="menu-card-img" loading="lazy" />
+              <span class="menu-card-badge">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🍵 Tea</span>
+              <h5 class="menu-card-title">Royal Masala Chai</h5>
+              <p class="menu-card-desc">A fragrant blend of Assam tea with ginger, cardamom, cinnamon, and spiced milk.
+              </p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹80</span>
+                <button class="btn-add-cart" aria-label="Add Royal Masala Chai to cart"><i
+                    class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TEA 2 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="tea" data-aos="fade-up" data-aos-delay="50">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Darjeeling Green Tea"
+                class="menu-card-img" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🍵 Tea</span>
+              <h5 class="menu-card-title">Darjeeling Green Tea</h5>
+              <p class="menu-card-desc">Delicate first-flush green tea from the hills of Darjeeling. Light and
+                refreshing.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹110</span>
+                <button class="btn-add-cart" aria-label="Add Darjeeling Green Tea to cart"><i
+                    class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COFFEE 1 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="coffee" data-aos="fade-up" data-aos-delay="100">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500&q=80"
+                alt="Signature Espresso" class="menu-card-img" loading="lazy" />
+              <span class="menu-card-badge">Chef's Pick</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">☕ Coffee</span>
+              <h5 class="menu-card-title">Signature Espresso</h5>
+              <p class="menu-card-desc">Double-shot espresso from single-origin Coorg beans. Rich, bold, and
+                full-bodied.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹150</span>
+                <button class="btn-add-cart" aria-label="Add Signature Espresso to cart"><i
+                    class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- COFFEE 2 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="coffee" data-aos="fade-up" data-aos-delay="150">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&q=80" alt="Caramel Latte"
+                class="menu-card-img" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">☕ Coffee</span>
+              <h5 class="menu-card-title">Caramel Cloud Latte</h5>
+              <p class="menu-card-desc">Smooth espresso with velvety steamed milk, house caramel drizzle, and sea salt
+                foam.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹200</span>
+                <button class="btn-add-cart" aria-label="Add Caramel Cloud Latte to cart"><i
+                    class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNACKS 1 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="snacks" data-aos="fade-up" data-aos-delay="0">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=500&q=80" alt="Butter Croissant"
+                class="menu-card-img" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🥐 Snacks</span>
+              <h5 class="menu-card-title">French Butter Croissant</h5>
+              <p class="menu-card-desc">Flaky, golden, and buttery croissant baked fresh every morning. Perfect with
+                coffee.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹120</span>
+                <button class="btn-add-cart" aria-label="Add Croissant to cart"><i class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SNACKS 2 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="snacks" data-aos="fade-up" data-aos-delay="50">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=500&q=80" alt="Club Sandwich"
+                class="menu-card-img" loading="lazy" />
+              <span class="menu-card-badge">Popular</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🥪 Snacks</span>
+              <h5 class="menu-card-title">Cafetea Club Sandwich</h5>
+              <p class="menu-card-desc">Toasted triple-decker with chicken tikka, cheese, lettuce, and our secret sauce.
+              </p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹220</span>
+                <button class="btn-add-cart" aria-label="Add Club Sandwich to cart"><i class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESSERTS 1 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="desserts" data-aos="fade-up"
+          data-aos-delay="100">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500&q=80"
+                alt="Belgian Chocolate Cake" class="menu-card-img" loading="lazy" />
+              <span class="menu-card-badge">Must Try</span>
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🍰 Desserts</span>
+              <h5 class="menu-card-title">Belgian Choco Cake</h5>
+              <p class="menu-card-desc">Rich dark chocolate ganache layered cake with hazelnut crunch and chocolate
+                mousse.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹280</span>
+                <button class="btn-add-cart" aria-label="Add Chocolate Cake to cart"><i class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESSERTS 2 -->
+        <div class="col-sm-6 col-lg-3 menu-card-wrapper" data-category="desserts" data-aos="fade-up"
+          data-aos-delay="150">
+          <div class="menu-card">
+            <div class="menu-card-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80" alt="Mango Cheesecake"
+                class="menu-card-img" loading="lazy" />
+            </div>
+            <div class="menu-card-body">
+              <span class="menu-card-category">🍰 Desserts</span>
+              <h5 class="menu-card-title">Mango Bliss Cheesecake</h5>
+              <p class="menu-card-desc">Creamy New York-style cheesecake topped with fresh Alphonso mango compote.</p>
+              <div class="menu-card-footer">
+                <span class="menu-card-price">₹260</span>
+                <button class="btn-add-cart" aria-label="Add Cheesecake to cart"><i class="bi bi-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Featured of the Day -->
+    <div class="row mt-5 featured-row" data-aos="fade-up">
+      <div class="col-12 ">
+        <div class="featured-day row g-0 align-items-stretch">
+          <div class="col-md-5 d-none d-md-block p-0 ">
+            <img src="https://images.unsplash.com/photo-1534040385115-33dcb3acba5b?w=800&q=80"
+              alt="Featured drink of the day" class="featured-img w-100 h-100 object-fit-cover" loading="lazy" />
+          </div>
+          <div class="col-md-7">
+            <div class="featured-day-content h-100 d-flex flex-column justify-content-center p-4 p-md-5">
+              <div class="featured-day-label">⭐ Featured Today</div>
+              <h3>Cold Brew Toffee Special</h3>
+              <p>Our signature 12-hour slow-cold-brewed coffee served over ice with house-made toffee syrup, fresh cream
+                cloud, and a dusting of cinnamon. Available only today!</p>
+              <div class="d-flex align-items-center gap-3 flex-wrap">
+                <span class="featured-price">₹240</span>
+                <a href="#contact" class="btn-gold">
+                  <i class="bi bi-calendar-check me-1"></i> Reserve Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       SPECIAL OFFERS SECTION
+  ============================ -->
+  <section id="offers">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Special Deals</span>
+        <h2 class="section-title">Irresistible <em>Offers</em> Just for You</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">Limited-time combos and seasonal specials — don't miss out!</p>
+      </div>
+
+      <div class="row g-4 mb-4">
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="offer-card">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700&q=80" alt="Morning Combo Offer"
+              class="offer-card-img" loading="lazy" />
+            <div class="offer-card-overlay">
+              <span class="offer-tag">🌅 Morning Deal</span>
+              <h4>Rise & Brew Combo</h4>
+              <p>Any Tea + Butter Croissant + Fresh Juice — the perfect morning start.</p>
+              <a href="#contact" class="offer-card-btn">Grab This Deal →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="offer-card">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=700&q=80" alt="Buy 1 Get 1 Coffee"
+              class="offer-card-img" loading="lazy" />
+            <div class="offer-card-overlay">
+              <span class="offer-tag">☕ Buy 1 Get 1</span>
+              <h4>Coffee Lovers' Special</h4>
+              <p>Buy any coffee and get one free — every Wednesday 3 PM to 5 PM.</p>
+              <a href="#contact" class="offer-card-btn">Claim Offer →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="offer-card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=700&q=80" alt="Dessert Platter"
+              class="offer-card-img" loading="lazy" />
+            <div class="offer-card-overlay">
+              <span class="offer-tag">🍰 Weekend Only</span>
+              <h4>Dessert Platter Fiesta</h4>
+              <p>5 dessert mini-portions + a hot beverage of your choice — only on weekends!</p>
+              <a href="#contact" class="offer-card-btn">Book It Now →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Promo Banner -->
+      <div class="offer-banner" data-aos="zoom-in">
+        <h3>🎉 This Month's Special: 20% Off All Combos!</h3>
+        <p>Book a table for 4 or more guests and enjoy 20% off your entire order — valid throughout April 2026.</p>
+        <a href="#contact" class="btn-gold">
+          <i class="bi bi-tag-fill me-2"></i> Book & Save
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       GALLERY SECTION
+  ============================ -->
+  <section id="gallery">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge" style="background: rgba(197,160,89,0.2); color: var(--soft-gold);">Gallery</span>
+        <h2 class="section-title">A Glimpse Into <em>Cafetea's</em> World</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.5);">Café vibes, beautiful brews, and decadent
+          bites — all in one frame.</p>
+      </div>
+
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="gallery-item " data-src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=700&q=80" alt="Café Interior"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=700&q=80" alt="Latte Art"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=700&q=80" alt="Café Snacks"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=700&q=80" alt="Dessert Platter"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=700&q=80" alt="Tea Pot and Cup"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-src="https://images.unsplash.com/photo-1540189549336-e6e99c3ec3e2?w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=500&q=80" alt="Fresh Food Bowl"
+            loading="lazy" />
+          <div class="gallery-overlay">
+            <div class="gallery-overlay-icon"><i class="bi bi-zoom-in"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">
+        <i class="bi bi-x-lg"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Gallery preview" />
+    </div>
+  </section>
+
+  <!-- ============================
+       TESTIMONIALS SECTION
+  ============================ -->
+  <section id="reviews">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Testimonials</span>
+        <h2 class="section-title">What Our <em>Regulars</em> Say</h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">Real words from real coffee & tea lovers who call Cafetea their second home.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Cafetea is my go-to spot every weekend! The Masala Chai here is unbeatable, and the café ambiance is so
+              cozy and warm. It's my little escape from the world."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Priya Sharma" class="testimonial-avatar"
+                loading="lazy" />
+              <div>
+                <p class="testimonial-name">Priya Sharma</p>
+                <p class="testimonial-role">Regular Customer · Mumbai</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "The Belgian Chocolate Cake and Caramel Latte are a match made in heaven! Every visit is a delightful
+              experience. Cafetea truly understands what comfort food means."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Verma" class="testimonial-avatar"
+                loading="lazy" />
+              <div>
+                <p class="testimonial-name">Rahul Verma</p>
+                <p class="testimonial-role">Food Blogger · Pune</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★☆</div>
+            <p class="testimonial-text">
+              "Booked a table for our anniversary dinner and the staff made it absolutely special. The decor, the food,
+              the service — everything was top-notch. We'll definitely be back!"
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sneha Kapoor" class="testimonial-avatar"
+                loading="lazy" />
+              <div>
+                <p class="testimonial-name">Sneha Kapoor</p>
+                <p class="testimonial-role">Loyal Customer · Delhi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "I come here every morning for my espresso fix before work. The baristas know my order by heart now! The
+              Darjeeling Green Tea is a revelation — I had no idea tea could taste this good."
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Arjun Nair" class="testimonial-avatar"
+                loading="lazy" />
+              <div>
+                <p class="testimonial-name">Arjun Nair</p>
+                <p class="testimonial-role">Tech Professional · Bangalore</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">
+              "Cafetea is where I bring all my clients! It's professional yet comfortable, the Wi-Fi is great, and the
+              food is always fresh. The Club Sandwich is absolutely divine. Highly recommended!"
+            </p>
+            <div class="testimonial-author">
+              <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Ananya Iyer" class="testimonial-avatar"
+                loading="lazy" />
+              <div>
+                <p class="testimonial-name">Ananya Iyer</p>
+                <p class="testimonial-role">Business Owner · Chennai</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       NEWSLETTER SECTION
+  ============================ -->
+  <section id="newsletter">
+    <div class="container" data-aos="fade-up">
+      <div class="newsletter-content">
+        <span class="section-badge" style="background: rgba(197,160,89,0.2); color: var(--gold-light);">Stay
+          Updated</span>
+        <h2 class="section-title mt-2" style="color: var(--warm-white);">Get <em>Exclusive</em> Offers in Your Inbox
+        </h2>
+        <p>Subscribe to our newsletter and be the first to know about new menu items, seasonal specials, and exclusive
+          member deals.</p>
+        <form id="newsletter-form" novalidate>
+          <div class="newsletter-form">
+            <input type="email" id="newsletter-email" class="newsletter-input" placeholder="Enter your email address..."
+              aria-label="Email address" />
+            <button type="submit" class="newsletter-btn">
+              <i class="bi bi-send-fill me-1"></i> Subscribe
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       RESERVATION / CONTACT SECTION
+  ============================ -->
+  <section id="contact">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="section-badge">Reservations</span>
+        <h2 class="section-title">Reserve Your <em>Perfect Table</em></h2>
+        <div class="gold-divider"></div>
+        <p class="section-subtitle">Book ahead and we'll make sure your table is ready with a warm welcome.</p>
+      </div>
+
+      <div class="row g-5">
+
+        <!-- Reservation Form -->
+        <div class="col-lg-7" data-aos="fade-right">
+          <div class="reservation-card">
+            <h4 class="mb-4" style="color: var(--coffee-brown); font-family: 'Playfair Display', serif;">
+              <i class="bi bi-calendar2-heart me-2 text-gold"></i>Book Your Spot
+            </h4>
+            <form id="reservation-form" novalidate>
+              <div class="row g-3">
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-name">Full Name</label>
+                  <input type="text" id="res-name" class="form-control" placeholder="e.g. piyush kumar"
+                    autocomplete="name" />
+                  <span class="form-feedback" id="res-name-feedback"></span>
+                </div>
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-email">Email Address</label>
+                  <input type="email" id="res-email" class="form-control" placeholder="e.g. piyush@email.com"
+                    autocomplete="email" />
+                  <span class="form-feedback" id="res-email-feedback"></span>
+                </div>
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-phone">Phone Number</label>
+                  <input type="tel" id="res-phone" class="form-control" placeholder="e.g. +91 6371 149 273"
+                    autocomplete="tel" />
+                  <span class="form-feedback" id="res-phone-feedback"></span>
+                </div>
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-guests">Number of Guests</label>
+                  <select id="res-guests" class="form-select">
+                    <option value="">Select guests...</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="3">3 People</option>
+                    <option value="4">4 People</option>
+                    <option value="5">5 People</option>
+                    <option value="6+">6+ People</option>
+                  </select>
+                  <span class="form-feedback" id="res-guests-feedback"></span>
+                </div>
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-date">Preferred Date</label>
+                  <input type="date" id="res-date" class="form-control" />
+                  <span class="form-feedback" id="res-date-feedback"></span>
+                </div>
+
+                <div class="col-sm-6">
+                  <label class="form-label" for="res-time">Preferred Time</label>
+                  <select id="res-time" class="form-select">
+                    <option value="">Select time...</option>
+                    <option value="08:00">8:00 AM – Opening</option>
+                    <option value="10:00">10:00 AM – Morning</option>
+                    <option value="12:00">12:00 PM – Lunch</option>
+                    <option value="15:00">3:00 PM – Afternoon</option>
+                    <option value="17:00">5:00 PM – Evening</option>
+                    <option value="19:00">7:00 PM – Dinner</option>
+                    <option value="21:00">9:00 PM – Late Evening</option>
+                  </select>
+                  <span class="form-feedback" id="res-time-feedback"></span>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label" for="res-message">Special Requests (Optional)</label>
+                  <textarea id="res-message" class="form-control"
+                    placeholder="Birthday celebration? Dietary needs? Window seat preference? Let us know..."></textarea>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" id="submit-reservation" class="btn-gold w-100 justify-content-center"
+                    style="padding: 1rem;">
+                    <i class="bi bi-calendar-check-fill me-2"></i> Confirm My Reservation
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-5" data-aos="fade-left">
+          <div class="contact-info">
+            <h4 class="mb-4" style="color: var(--coffee-brown); font-family: 'Playfair Display', serif;">
+              <i class="bi bi-geo-alt-fill me-2 text-gold"></i>Find Us Here
+            </h4>
+
+            <div class="contact-item">
+              <div class="d-flex gap-3">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <h6>Our Address</h6>
+                  <p>Thalej Near metro station, Ahmedabad, Gujarat</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <h6>Phone</h6>
+                  <p>+91 6371 149 273<br>+91 11 2345 6789</p>
+                </div>
+              </div>
+              <div class="d-flex gap-3">
+                <div class="contact-icon">📧</div>
+                <div>
+                  <h6>Email</h6>
+                  <p>hello@cafeteacafe.com<br>reservations@cafeteacafe.com</p>
+                </div>
+              </div>
+            </div>
+            <div class="opening-hours mt-4">
+              <h6><i class="bi bi-clock me-2"></i>Opening Hours</h6>
+              <div class="hours-row"><span>Monday – Friday</span><span>8:00 AM – 10:00 PM</span></div>
+              <div class="hours-row"><span>Saturday</span><span>8:00 AM – 11:00 PM</span></div>
+              <div class="hours-row"><span>Sunday</span><span>9:00 AM – 9:00 PM</span></div>
+              <div class="hours-row"><span>Public Holidays</span><span>10:00 AM – 8:00 PM</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================
+       FOOTER
+  ============================ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- Brand Column -->
+        <div class="col-lg-4">
+          <a href="#hero" class="footer-brand text-decoration-none">
+            ☕ Cafetea <span>Cafe</span>
+          </a>
+          <p class="footer-desc">
+            A premium café experience crafted with love, quality, and a deep passion for great flavors. Your cozy corner
+            of the world, open every day.
+          </p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#offers">Offers</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Reservation</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu Categories -->
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Menu</p>
+          <ul class="footer-links">
+            <li><a href="#menu">🍵 Tea Selection</a></li>
+            <li><a href="#menu">☕ Coffee Bar</a></li>
+            <li><a href="#menu">🥐 Snacks</a></li>
+            <li><a href="#menu">🍰 Desserts</a></li>
+            <li><a href="#offers">Combo Deals</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-lg-4">
+          <p class="footer-heading">Contact Us</p>
+          <ul class="footer-links">
+            <li>
+              <a href="https://maps.google.com" target="_blank" rel="noopener">
+                <i class="bi bi-geo-alt text-gold"></i>
+                Thalej Near metro station, Ahmedabad, Gujarat   
+              </a>
+            </li>
+            <li>
+              <a href="tel:+919876543210">
+                <i class="bi bi-telephone text-gold"></i>
+                +91 6371 149 273
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hello@cafeteacafe.com">
+                <i class="bi bi-envelope text-gold"></i>
+                hello@cafeteacafe.com
+              </a>
+            </li>
+            <li>
+              <a href="#contact">
+                <i class="bi bi-clock text-gold"></i>
+                Mon–Fri: 8 AM – 10 PM
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          &copy; 2026 <span>Cafetea Cafe</span>. All rights reserved. Crafted with ☕ &amp; ❤️
+        </p>
+        <p class="footer-copyright">
+          Designed for <span>BVICAM College Mini Project</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll-to-top button -->
+  <button id="scroll-top" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Toast notification container -->
+  <div class="toast-notification" id="toast-notification"></div>
+
+  <!-- ============================
+       SCRIPTS
+  ============================ -->
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
